@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sign in | Mark Tucker</title>
+<meta name="description" content="Members sign in to marktucker.au.">
+<link rel="canonical" href="https://marktucker.au/login.html">
+<link rel="icon" type="image/svg+xml" href="mt-logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{--paper:#f1f3f6;--ink:#14244a;--ink-soft:#4a5672;--rule:#b9c1cf;--seal:#8c2a22;--brass:#94701f;--card:#fbfcfd}
+@media (prefers-color-scheme:dark){:root{--paper:#0e1526;--ink:#dfe5f1;--ink-soft:#9aa6bf;--rule:#2e3b57;--seal:#e07a6c;--brass:#d4ae5a;--card:#121b30;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Source Serif 4",Georgia,serif;font-size:1.075rem;line-height:1.65;padding:2rem 1rem 3rem}
+main{max-width:46rem;margin:0 auto}
+.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.mark img{display:block;width:64px;height:64px}
+.links{font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;display:flex;gap:1.1rem;flex-wrap:wrap}
+.links a{color:var(--ink);text-decoration:none;border-bottom:1px solid transparent}
+.links a:hover,.links a[aria-current]{border-color:var(--seal);color:var(--seal)}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--seal)}
+h1{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:clamp(2rem,6vw,2.8rem);line-height:1.1;margin:.6rem 0 1.2rem}
+h2{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:1.45rem;margin:2.2rem 0 .5rem}
+p,li{margin:0 0 .9rem}
+a{color:var(--seal)}
+.lede{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-size:1.25rem;line-height:1.4;color:var(--ink-soft)}
+.mono{font-family:"IBM Plex Mono",monospace;font-size:.8rem;letter-spacing:.04em;color:var(--ink-soft)}
+.card{background:var(--card);border:1px solid var(--ink);padding:1.3rem 1.4rem;margin:0 0 1rem}
+.card h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:1.2rem;margin:0 0 .4rem}
+.num{font-family:"IBM Plex Mono",monospace;color:var(--seal);font-size:.85rem;letter-spacing:.06em;margin-right:.5rem}
+ol.locked{list-style:none;padding:0;columns:2 18rem;column-gap:2rem}
+ol.locked li{break-inside:avoid;margin:0 0 .35rem;color:var(--ink-soft)}
+.lock{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--brass);margin-left:.35rem}
+.btn{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:.88rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:.9rem 1.4rem;border:1px solid var(--ink);background:var(--card);color:var(--seal);margin:.4rem .5rem .4rem 0}
+.btn:hover{background:var(--seal);border-color:var(--seal);color:var(--paper)}
+.btn[aria-disabled=true]{opacity:.55;pointer-events:none}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;padding-left:2.4rem;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:.05rem;font-family:"IBM Plex Mono",monospace;color:var(--seal);border:1px solid var(--seal);width:1.6rem;height:1.6rem;display:grid;place-items:center;font-size:.8rem}
+hr{border:0;border-top:1px solid var(--rule);margin:2.2rem 0 1rem}
+</style>
+<meta name="mt-api" content="">
+<style>
+form.si{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}
+form.si input{flex:1 1 16rem;font:inherit;padding:.85rem .9rem;border:1px solid var(--ink);background:var(--card);color:var(--ink);border-radius:0}
+form.si button{font-family:"IBM Plex Mono",monospace;font-size:.88rem;letter-spacing:.1em;text-transform:uppercase;padding:.85rem 1.3rem;border:1px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
+#msg{min-height:1.6rem}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><a class="mark" href="/" aria-label="Mark Tucker, home"><img src="mt-logo.svg" alt="MT" width="64" height="64"></a>
+<nav class="links" aria-label="Site"><a href="/">Home</a><a href="login.html" aria-current="page">Sign in</a><a href="members.html">Members</a><a href="/#books">Books</a></nav></div>
+<span class="eyebrow">Members</span>
+<h1>Sign in</h1>
+<p class="lede">Members sign in here to reach the guide.</p>
+<p>Type the email address you joined with. We'll send you a link that signs you in; there's no password to remember.</p>
+<form class="si" id="f"><label class="mono" for="em" style="flex-basis:100%">Email address</label>
+<input id="em" type="email" autocomplete="email" required placeholder="you@example.com"><button type="submit">Send my link</button></form>
+<p id="msg" class="mono" role="status"></p>
+<p>Not a member yet? <a href="members.html">See what membership gives you</a>.</p>
+<script>
+{const API=document.querySelector('meta[name=mt-api]').content.replace(/\/$/,''),m=document.getElementById('msg');
+if(!API)m.textContent="Members' sign-in opens with the release in January 2027.";
+else fetch(API+'/me',{credentials:'include'}).then(r=>r.ok&&location.replace('guide.html')).catch(()=>{});
+document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();
+ if(!API){m.textContent="Members' sign-in opens with the release in January 2027.";return}
+ m.textContent='Sending…';
+ try{const r=await fetch(API+'/login',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:document.getElementById('em').value})});
+  m.textContent=r.ok?'If that address belongs to a member, a sign-in link is on its way. Check your inbox.':'Something went wrong. Try again in a minute.'}
+ catch{m.textContent='Something went wrong. Try again in a minute.'}});}
+</script>
+<hr>
+<p class="mono">© 2026 Mark Tucker · marktucker.au · <a href="privacy.html">Privacy</a> · For education only; nothing on this site is legal, financial or tax advice.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The guide | Mark Tucker</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="The members' guide.">
+<link rel="canonical" href="https://marktucker.au/guide.html">
+<link rel="icon" type="image/svg+xml" href="mt-logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{--paper:#f1f3f6;--ink:#14244a;--ink-soft:#4a5672;--rule:#b9c1cf;--seal:#8c2a22;--brass:#94701f;--card:#fbfcfd}
+@media (prefers-color-scheme:dark){:root{--paper:#0e1526;--ink:#dfe5f1;--ink-soft:#9aa6bf;--rule:#2e3b57;--seal:#e07a6c;--brass:#d4ae5a;--card:#121b30;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Source Serif 4",Georgia,serif;font-size:1.075rem;line-height:1.65;padding:2rem 1rem 3rem}
+main{max-width:46rem;margin:0 auto}
+.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.mark img{display:block;width:64px;height:64px}
+.links{font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;display:flex;gap:1.1rem;flex-wrap:wrap}
+.links a{color:var(--ink);text-decoration:none;border-bottom:1px solid transparent}
+.links a:hover,.links a[aria-current]{border-color:var(--seal);color:var(--seal)}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--seal)}
+h1{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:clamp(2rem,6vw,2.8rem);line-height:1.1;margin:.6rem 0 1.2rem}
+h2{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:1.45rem;margin:2.2rem 0 .5rem}
+p,li{margin:0 0 .9rem}
+a{color:var(--seal)}
+.lede{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-size:1.25rem;line-height:1.4;color:var(--ink-soft)}
+.mono{font-family:"IBM Plex Mono",monospace;font-size:.8rem;letter-spacing:.04em;color:var(--ink-soft)}
+.card{background:var(--card);border:1px solid var(--ink);padding:1.3rem 1.4rem;margin:0 0 1rem}
+.card h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:1.2rem;margin:0 0 .4rem}
+.num{font-family:"IBM Plex Mono",monospace;color:var(--seal);font-size:.85rem;letter-spacing:.06em;margin-right:.5rem}
+ol.locked{list-style:none;padding:0;columns:2 18rem;column-gap:2rem}
+ol.locked li{break-inside:avoid;margin:0 0 .35rem;color:var(--ink-soft)}
+.lock{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--brass);margin-left:.35rem}
+.btn{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:.88rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:.9rem 1.4rem;border:1px solid var(--ink);background:var(--card);color:var(--seal);margin:.4rem .5rem .4rem 0}
+.btn:hover{background:var(--seal);border-color:var(--seal);color:var(--paper)}
+.btn[aria-disabled=true]{opacity:.55;pointer-events:none}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;padding-left:2.4rem;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:.05rem;font-family:"IBM Plex Mono",monospace;color:var(--seal);border:1px solid var(--seal);width:1.6rem;height:1.6rem;display:grid;place-items:center;font-size:.8rem}
+hr{border:0;border-top:1px solid var(--rule);margin:2.2rem 0 1rem}
+</style>
+<meta name="mt-api" content="">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f1f3f6,#0e1526);--ink:light-dark(#14202c,#e8eef4);--soft:light-dark(#5a6b7b,#9fb0c0);--blue:#8c2a22;--band:light-dark(#14244a,#0e1526);--me:light-dark(#efe7e4,#2a1c22);--line:light-dark(#d9e3ec,#243444);--card:light-dark(#fbfcfd,#121b30);--accent:#94701f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--band);color:#fff;padding:22px 20px 18px}
+header div{max-width:1240px;margin:0 auto}
+h1{font:600 clamp(30px,5vw,46px)/1.05 Literata,Georgia,serif;margin:0 0 6px}
+header p{margin:0;opacity:.92;max-width:62ch}
+.draft{display:inline-block;margin-top:10px;font-size:13px;background:rgba(255,255,255,.16);padding:4px 10px;border-radius:99px}
+main{max-width:1240px;margin:0 auto;padding:16px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+#chat{border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;min-height:70vh;background:var(--bg)}
+#log{flex:1;padding:18px;display:flex;flex-direction:column;gap:14px;overflow-y:auto;max-height:72vh}
+.msg{max-width:78ch;padding:12px 15px;border-radius:12px;overflow-wrap:anywhere}
+.msg p{margin:0 0 .6em}.msg p:last-child{margin:0}.msg ul,.msg ol{margin:.2em 0 .6em;padding-left:1.3em}
+.msg h3{font:600 17px/1.3 Literata,Georgia,serif;margin:.4em 0 .3em}
+.me{align-self:flex-end;background:var(--me)}
+.guide{align-self:flex-start;background:var(--card);border-left:3px solid var(--blue)}
+.who{font-size:13px;color:var(--soft);margin-bottom:4px}
+.empty{color:var(--soft);margin:auto;text-align:center;max-width:46ch;padding:30px 10px}
+.empty b{display:block;font:600 22px/1.2 Literata,Georgia,serif;color:var(--ink);margin-bottom:8px}
+.starters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+form{display:flex;gap:10px;padding:12px;border-top:1px solid var(--line)}
+textarea{flex:1;font:16px/1.45 Inter,system-ui,sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:10px;resize:vertical;min-height:52px;background:var(--bg);color:var(--ink)}
+button{font:600 15px Inter,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--blue)}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+aside{display:flex;flex-direction:column;gap:14px}
+.box{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.box h2{font:600 18px/1.2 Literata,Georgia,serif;margin:0 0 8px}
+.box p{margin:0 0 10px;font-size:15px}.box p:last-child{margin:0}
+.box button{width:100%;margin-top:6px}
+label{font-size:14px;color:var(--soft);display:block;margin-bottom:4px}
+select{width:100%;font:16px Inter,system-ui,sans-serif;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 8px}
+#status{font-size:14px;color:var(--soft);min-height:1.4em;padding:0 18px 8px}
+#briefbox{display:none}
+#brief{white-space:pre-wrap;font-size:15px;max-height:50vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+small{color:var(--soft);font-size:13px}
+
+body{padding:1.2rem}</style>
+</head>
+<body>
+
+<div class="top" style="max-width:72rem;margin:0 auto 1rem"><a class="mark" href="/" aria-label="Mark Tucker, home"><img src="mt-logo.svg" alt="MT" width="64" height="64"></a>
+<nav class="links" aria-label="Site"><a href="/">Home</a><a href="login.html">Sign in</a><a href="members.html" aria-current="page">Members</a><a href="/#books">Books</a></nav></div>
+<main class="guide">
+<section id="chat" aria-label="Conversation">
+<div id="log" aria-live="polite">
+<div class="empty" id="empty"><b>What's on your mind?</b>Say it in your own words. The guide will say it back to you first, so you both know you have it right.
+<div class="starters" id="starters"></div></div>
+</div>
+<div id="status"></div>
+<form id="f">
+<textarea id="q" rows="2" placeholder="Type your question…" aria-label="Your question"></textarea>
+<button id="send" type="submit">Send</button>
+</form>
+</section>
+
+<aside>
+<div class="box">
+<h2>Take this further</h2>
+<p>Turns the conversation into a short written brief you can give a lawyer or other professional.</p>
+<button id="mk" class="ghost" type="button" disabled>Write the brief</button>
+</div>
+<div class="box" id="briefbox">
+<h2>Your brief</h2>
+<div id="brief"></div>
+<button id="copy" type="button">Copy the brief</button>
+</div>
+<div class="box">
+<h2>Conversation</h2>
+<p id="who"><small></small></p>
+<button id="new" class="ghost" type="button">Start a new conversation</button>
+<button id="out" class="ghost" type="button">Sign out</button>
+</div>
+<div class="box">
+<p><small>The guide is an AI (Claude, by Anthropic) working from Mark Tucker's maxims. It analyses and explains. It is not legal, medical or financial advice on your own matter. If you're in danger or thinking of harming yourself, call 000 or Lifeline 13 11 14 in Australia, or your local emergency number.</small></p>
+<p><small id="ver"></small></p>
+</div>
+</aside>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+const API=document.querySelector('meta[name=mt-api]').content.replace(/\/$/,'');
+const log=$('log'),q=$('q'),send=$('send'),mk=$('mk'),st=$('status');
+let S={msgs:[],brief:''},busy=false,ctl=null,ok=false;
+const STARTERS=['I got a letter from a bank demanding money. What do I do?','Why do I keep ending up in the same kind of argument?','What is Maxim 56 really saying?','I lent a friend money and they won\'t pay it back.'];
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function inline(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(^|[^*])\*([^*\n]+)\*/g,'$1<i>$2</i>')}
+function md(t){
+  const out=[];let list=null;
+  const close=()=>{if(list){out.push(`</${list}>`);list=null}};
+  for(const raw of String(t).split('\n')){
+    const l=raw.trimEnd();let m;
+    if(!l.trim()){close();continue}
+    if(m=l.match(/^#{1,4}\s+(.*)/)){close();out.push(`<h3>${inline(m[1])}</h3>`);continue}
+    if(m=l.match(/^\s*[-*•]\s+(.*)/)){if(list!=='ul'){close();out.push('<ul>');list='ul'}out.push(`<li>${inline(m[1])}</li>`);continue}
+    if(m=l.match(/^\s*\d+[.)]\s+(.*)/)){if(list!=='ol'){close();out.push('<ol>');list='ol'}out.push(`<li>${inline(m[1])}</li>`);continue}
+    close();out.push(`<p>${inline(l)}</p>`);
+  }
+  close();return out.join('');
+}
+
+function bubble(m){
+  const d=document.createElement('div');
+  d.className='msg '+(m.role==='user'?'me':'guide');
+  d.innerHTML=`<div class="who">${m.role==='user'?'You':'Guide'}</div><div class="body">${m.role==='user'?md(m.content):md(m.content||'…')}</div>`;
+  return d;
+}
+function render(){
+  log.querySelectorAll('.msg').forEach(e=>e.remove());
+  $('empty').style.display=S.msgs.length?'none':'';
+  S.msgs.forEach(m=>log.appendChild(bubble(m)));
+  log.scrollTop=log.scrollHeight;
+  mk.disabled=busy||!ok||S.msgs.filter(m=>m.role==='assistant').length<1;
+  send.disabled=busy;
+  $('briefbox').style.display=S.brief?'block':'none';
+  $('brief').textContent=S.brief;
+}
+$('starters').innerHTML=STARTERS.map((s,i)=>`<button class="ghost" type="button" data-i="${i}">${esc(s)}</button>`).join('');
+$('starters').addEventListener('click',e=>{const b=e.target.closest('button');if(b){q.value=STARTERS[+b.dataset.i];q.focus()}});
+
+
+async function stream(mode,messages,onText){
+  const r=await fetch(API+'/guide',{method:'POST',credentials:'include',signal:ctl.signal,headers:{'content-type':'application/json'},body:JSON.stringify({mode,messages})});
+  if(r.status===401){location.replace('login.html');throw new Error('signed out')}
+  if(r.status===429){const j=await r.json().catch(()=>({}));throw new Error(j.message||'You have used this month\'s questions.')}
+  if(!r.ok||!r.body)throw new Error('The guide could not answer just now.');
+  const rd=r.body.getReader(),dec=new TextDecoder();let text='',buf='';
+  for(;;){const {value,done}=await rd.read();if(done)break;buf+=dec.decode(value,{stream:true});
+    let i;while((i=buf.indexOf('\n\n'))>=0){const ev=buf.slice(0,i);buf=buf.slice(i+2);
+      const data=ev.split('\n').filter(l=>l.startsWith('data:')).map(l=>l.slice(5).trim()).join('');
+      if(!data)continue;const j=JSON.parse(data);
+      if(j.t){text+=j.t;onText(text)} if(j.error)throw new Error(j.error); if(j.done&&j.cut)st.textContent='The answer was cut short. Ask it to carry on.';}}
+  return text;
+}
+async function ask(text){
+  if(busy||!text.trim()||!ok)return;
+  S.msgs.push({role:'user',content:text.trim()});const a={role:'assistant',content:''};S.msgs.push(a);
+  busy=true;q.value='';render();const body=log.lastElementChild.querySelector('.body');
+  st.textContent='The guide is reading it through the maxims…';ctl=new AbortController();
+  try{a.content=await stream('chat',S.msgs.slice(0,-1),t=>{a.content=t;body.innerHTML=md(t);log.scrollTop=log.scrollHeight});if(st.textContent.startsWith('The guide is'))st.textContent=''}
+  catch(e){if(!a.content){S.msgs.splice(-2,2);q.value=text}st.textContent=e.message}
+  busy=false;save();render();
+}
+async function brief(){
+  if(busy||!ok)return;busy=true;render();st.textContent='Writing the brief…';ctl=new AbortController();
+  try{S.brief=await stream('brief',S.msgs,()=>{});st.textContent=''}catch(e){st.textContent=e.message}
+  busy=false;save();render();if(S.brief)$('briefbox').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function save(){try{sessionStorage.setItem('mt_guide',JSON.stringify(S))}catch{}}
+$('f').addEventListener('submit',e=>{e.preventDefault();ask(q.value)});
+q.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();ask(q.value)}});
+mk.addEventListener('click',brief);
+$('new').addEventListener('click',()=>{if(ctl)ctl.abort();busy=false;S={msgs:[],brief:''};save();st.textContent='';render();q.focus()});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(S.brief);st.textContent='Brief copied.'}catch{st.textContent='Select the brief and copy it by hand.'}});
+$('out').addEventListener('click',async()=>{try{await fetch(API+'/logout',{method:'POST',credentials:'include'})}catch{}location.replace('login.html')});
+try{const s=JSON.parse(sessionStorage.getItem('mt_guide')||'null');if(s&&Array.isArray(s.msgs))S=s}catch{}
+render();
+if(!API){st.textContent="The guide opens to members with the release in January 2027.";}
+else fetch(API+'/me',{credentials:'include'}).then(async r=>{if(r.status===401)return location.replace('login.html');const j=await r.json();ok=true;
+  $('who').innerHTML='<small>Signed in as '+esc(j.email)+'. '+esc(String(j.left))+' questions left this month.</small>';render()})
+  .catch(()=>{st.textContent='The guide could not be reached just now.'});
+}
+</script>
+</body>
+</html>

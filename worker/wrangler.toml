@@ -1,0 +1,22 @@
+# The members' API for marktucker.au. Not deployed yet: it needs Mark's yes,
+# a Cloudflare account, an Anthropic API key, Stripe and an email sender.
+name = "marktucker-members"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+routes = [{ pattern = "api.marktucker.au", custom_domain = true }]
+
+[vars]
+SITE = "https://marktucker.au"
+MONTHLY_QUESTIONS = "60"
+MODEL = "claude-opus-5-5"
+
+[[kv_namespaces]]
+binding = "KV"   # holds the guide bundle (key "bundle"), sign-in tokens and monthly counts
+id = "SET_ON_DEPLOY"
+
+# Secrets, set with `wrangler secret put NAME`, never in this file:
+#   ANTHROPIC_API_KEY   Claude API key
+#   SESSION_SECRET      long random string for signing sign-ins
+#   STRIPE_SECRET_KEY   to check that an email has an active membership
+#   RESEND_API_KEY      to send the sign-in email
