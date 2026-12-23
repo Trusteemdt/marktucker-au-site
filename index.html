@@ -44,6 +44,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 header.mast{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule)}
 .mast .wrap{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;align-items:baseline;justify-content:center;padding-block:.7rem}
 nav{flex:1 1 100%}
+.mast .wrap{position:relative}
+.login{position:absolute;right:var(--gutter,1.25rem);top:1.15rem;font-family:var(--display);font-weight:700;font-size:1.05rem;color:var(--seal);text-decoration:none;border:1px solid var(--seal);border-radius:3px;padding:.2rem .65rem}
+.login:hover{background:var(--seal);color:var(--paper)}
+@media (max-width:760px){.login{position:static;order:-1;flex:1 1 100%;text-align:right;border:0;padding:0;font-size:.95rem}}
 .name{font-family:var(--display);font-weight:700;font-size:1.5rem;letter-spacing:.01em;text-decoration:none;display:inline-flex;align-items:baseline;gap:.5rem}
 .name:hover{color:var(--seal)}
 .mt{font-family:var(--display);font-weight:700;font-size:2.4rem;line-height:1;color:var(--seal);text-decoration:none}
@@ -278,6 +282,7 @@ nav a:hover,.eyebrow:hover,.adv-cap:hover,.adv-hd:hover,.adv-h:hover b,.adv-h:ho
   <div class="wrap">
     <a class="mt" href="#top" aria-label="Mark Tucker, back to top">MT</a>
     <a class="name" href="#top">Mark Tucker</a>
+    <a class="login" href="login.html">Members' login</a>
     <nav aria-label="Sections"><ul>
       <li><a href="#brief">The Reasoning</a></li>
       <li><a href="#essay">The Essays</a></li>
@@ -289,7 +294,6 @@ nav a:hover,.eyebrow:hover,.adv-cap:hover,.adv-hd:hover,.adv-h:hover b,.adv-h:ho
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Social Media &amp; Contact</a></li>
       <li><a href="#sources">Sources</a></li>
-      <li><a href="login.html" style="font-weight:600">Members' login</a></li>
     </ul></nav>
   </div>
 </header>
